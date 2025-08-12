@@ -1,0 +1,23 @@
+{
+  "name": "cookie-challenge",
+  "version": "1.0.0",
+  "description": "Cookie Monster",
+  "keywords": [
+    "N/A"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "y"
+  },
+  "license": "ISC",
+  "author": "Douglas Jackson",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon app.js",
+    "test": "test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
